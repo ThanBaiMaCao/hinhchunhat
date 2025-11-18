@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\c#\\appTinhSHCN\\",
+  "WorkspaceRootPath": "C:\\Users\\ACER\\source\\repos\\ThanBaiMaCao\\hinhchunhat\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2B327363-D0C7-4625-9FCD-CD9F639285A5}|appTinhSHCN.csproj|d:\\c#\\apptinhshcn\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2B327363-D0C7-4625-9FCD-CD9F639285A5}|appTinhSHCN.csproj|c:\\users\\acer\\source\\repos\\thanbaimacao\\hinhchunhat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2B327363-D0C7-4625-9FCD-CD9F639285A5}|appTinhSHCN.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2B327363-D0C7-4625-9FCD-CD9F639285A5}|appTinhSHCN.csproj|d:\\c#\\apptinhshcn\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{2B327363-D0C7-4625-9FCD-CD9F639285A5}|appTinhSHCN.csproj|C:\\Users\\ACER\\source\\repos\\ThanBaiMaCao\\hinhchunhat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{2B327363-D0C7-4625-9FCD-CD9F639285A5}|appTinhSHCN.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -18,21 +18,29 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Form1.cs",
-              "DocumentMoniker": "D:\\c#\\appTinhSHCN\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\ThanBaiMaCao\\hinhchunhat\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "D:\\c#\\appTinhSHCN\\Form1.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\ThanBaiMaCao\\hinhchunhat\\Form1.cs",
               "RelativeToolTip": "Form1.cs",
-              "ViewState": "AQIAACcAAAAAAAAAAAAowCsAAAA9AAAA",
+              "ViewState": "AQIAACcAAAAAAAAAAAA7wCsAAAA9AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-20T12:53:16.521Z",
               "EditorCaption": ""
@@ -41,13 +49,11 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "D:\\c#\\appTinhSHCN\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\ThanBaiMaCao\\hinhchunhat\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
               "ToolTip": "D:\\c#\\appTinhSHCN\\Form1.cs [Design]",
-              "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T12:51:48.057Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-10-20T12:51:48.057Z"
             }
           ]
         }
