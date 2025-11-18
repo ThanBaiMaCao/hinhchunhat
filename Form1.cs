@@ -57,7 +57,7 @@ namespace appTinhSHCN
         private void textBox1_TextChanged(object sender, EventArgs e)
         {
 
-        }
+        }//dđ
         private void btnReset_Click(object sender, EventArgs e)
         {
             txtNhapD.Text = " ";
