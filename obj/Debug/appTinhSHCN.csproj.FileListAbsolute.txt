@@ -1,0 +1,10 @@
+D:\c#\appTinhSHCN\bin\Debug\appTinhSHCN.exe.config
+D:\c#\appTinhSHCN\bin\Debug\appTinhSHCN.exe
+D:\c#\appTinhSHCN\bin\Debug\appTinhSHCN.pdb
+D:\c#\appTinhSHCN\obj\Debug\appTinhSHCN.csproj.AssemblyReference.cache
+D:\c#\appTinhSHCN\obj\Debug\appTinhSHCN.Form1.resources
+D:\c#\appTinhSHCN\obj\Debug\appTinhSHCN.Properties.Resources.resources
+D:\c#\appTinhSHCN\obj\Debug\appTinhSHCN.csproj.GenerateResource.cache
+D:\c#\appTinhSHCN\obj\Debug\appTinhSHCN.csproj.CoreCompileInputs.cache
+D:\c#\appTinhSHCN\obj\Debug\appTinhSHCN.exe
+D:\c#\appTinhSHCN\obj\Debug\appTinhSHCN.pdb
